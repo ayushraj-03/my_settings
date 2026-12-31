@@ -5,6 +5,7 @@ A Flutter mobile application developed for **Mobile Application Development** at
 - **College:** St. Xavier's College (Autonomous), Mumbai
 - **Subject:** Mobile Application Development
 - **Topic:** Local Data Storage with SharedPreferences
+- **Live Demo:** https://ayushraj-03.github.io/my_settings/
 
 ## Aim and Objectives
 
